@@ -1,6 +1,8 @@
 # 7-Days-to-Die-A19-Modlets
 This are modlets from the Netherlands made for 7 Days to Die users to use.
 
+The current Feel mods for 7 Days to Die 3.5, also as Day8 resources: https://day8.steelhullstudio.nl/
+
 [Download DP_Power](https://www.nexusmods.com/7daystodie/mods/956)
 
 Join Discord for more info.
